@@ -231,3 +231,7 @@ td.actions .btn { margin-left: .4rem; }
 .human-widget { display: flex; justify-content: center; min-height: 66px; }
 .human-status { min-height: 1.5rem; margin: .9rem 0 0 !important; font-size: .92rem; }
 .human-box .btn { margin-top: .5rem; }
+
+.footer-credit { margin-top: .35rem; font-size: .85rem; opacity: .85; }
+.footer-credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.footer-credit a:hover { color: var(--saffron); }
