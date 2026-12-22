@@ -47,8 +47,13 @@ export default function App() {
         </Routes>
       </main>
       <footer className="footer">
-        <div className="container">OmniShelf - The Library. Read freely, one shelf at a time.</div>
-      </footer>
+  <div className="container">
+    OmniShelf - The Library. Read freely, one shelf at a time.
+    <div className="footer-credit">
+      Built by <a href="https://github.com/Pir-Hilal-Ahmad" target="_blank" rel="noopener noreferrer">Pir Hilal Ahmad</a>
+    </div>
+  </div>
+</footer>
     </>
   );
 }
