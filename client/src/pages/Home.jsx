@@ -50,10 +50,13 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="container hero-copy">
-          <h1>
-            <span>Pick a shelf.</span> <span>Start reading.</span>
+                    <h1>
+            <span>OmniShelf.</span> <span>Pick a shelf. Start reading.</span>
           </h1>
-          <p>Books are sorted by section. Open one and read it right here in your browser.</p>
+          <p>
+            Welcome to OmniShelf (Omni Library)—browse books sorted by section, open one, and read it right here in your browser.
+          </p>
+
           <input
             className="search"
             type="search"
