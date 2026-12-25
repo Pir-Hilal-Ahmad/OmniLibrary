@@ -4,6 +4,7 @@ import BookCard from '../components/BookCard.jsx';
 import Spines from '../components/Spines.jsx';
 import ThoughtTicker from '../components/ThoughtTicker.jsx';
 
+
 export default function Home() {
   const [categories, setCategories] = useState([]);
   const [latest, setLatest] = useState([]);
