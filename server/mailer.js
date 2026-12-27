@@ -2,7 +2,7 @@
 //   1. Brevo web API  (BREVO_API_KEY + MAIL_FROM)   - works on Render's free tier
 //   2. SMTP, e.g. Gmail (SMTP_USER + SMTP_PASS)     - works on your computer, but Render's free tier blocks SMTP
 //   3. Nothing set: the code is printed in the server terminal (local testing only, never in production)
-const FROM_NAME = () => process.env.MAIL_FROM_NAME || 'OmniBookshelf';
+const FROM_NAME = () => process.env.MAIL_FROM_NAME || 'OmniShelf';
 const FROM_EMAIL = () => process.env.MAIL_FROM || process.env.SMTP_USER;
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -16,12 +16,12 @@ function mailError(message, status = 502) {
 // purpose: 'signup' (default) or 'reset'
 function build(name, code, purpose) {
   const reset = purpose === 'reset';
-  const subject = reset ? `${code} is your OmniBookshelf password reset code` : `${code} is your OmniBookshelf code`;
+  const subject = reset ? `${code} is your OmniShelf password reset code` : `${code} is your OmniShelf code`;
   const intro = reset ? 'use this code to reset your password:' : 'use this code to finish creating your account:';
   const outro = reset
     ? "If you didn't ask to reset your password, you can ignore this email. Your password has not been changed."
     : "If you didn't try to sign up, you can ignore this email.";
-  const text = `Hi ${name},\n\nUse this code to ${reset ? 'reset your OmniBookshelf password' : 'finish creating your OmniBookshelf account'}: ${code}\nIt expires in 10 minutes.\n\n${outro}`;
+  const text = `Hi ${name},\n\nUse this code to ${reset ? 'reset your OmniShelf password' : 'finish creating your OmniShelf account'}: ${code}\nIt expires in 10 minutes.\n\n${outro}`;
   const html = `<div style="font-family:Arial,sans-serif;max-width:420px;margin:auto;padding:24px;color:#1b2433">
   <h2 style="margin:0 0 12px;color:#0f1b2d">OmniBookshelf <span style="font-weight:400;color:#5e6b7c">- The Library</span></h2>
   <p>Hi ${esc(name)}, ${intro}</p>
@@ -81,3 +81,4 @@ async function sendOtp(to, name, code, purpose = 'signup') {
 }
 
 module.exports = { sendOtp };
+.. update accordingly
