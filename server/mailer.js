@@ -81,4 +81,3 @@ async function sendOtp(to, name, code, purpose = 'signup') {
 }
 
 module.exports = { sendOtp };
-.. update accordingly
