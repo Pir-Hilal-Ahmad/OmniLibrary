@@ -1,4 +1,4 @@
-# OmniBookshelf
+# OmniShelf- The Library 
 
 A MERN library website. Anyone can browse and read books online, organised into sections (categories). Readers and admins each have their own login and signup. Admins add, edit and delete books and sections.
 live link https://omni-library-eight.vercel.app
