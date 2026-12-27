@@ -18,10 +18,10 @@ export default function Navbar() {
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <Link to="/" className="brand">
-          <Mark />
-          <span>OmniShelf<span className="brand-sub"> - The Library</span></span>
-        </Link>
+       <Link to="/" className="brand">
+  <Mark />
+  <span>OmniBookshelf<span className="brand-sub"> - The Library</span></span>
+</Link>>
         <nav>
           {!user && (
             <>
